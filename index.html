@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Professional résumé of Ratnakar, MBA student specializing in Finance.">
+<title>Ratnakar | MBA Résumé</title>
+<style>
+  :root {
+    --navy: #142b4a;
+    --blue: #28618c;
+    --ink: #263445;
+    --muted: #627184;
+    --line: #dce4ec;
+    --paper: #ffffff;
+    --background: #eef2f6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 16px;
+    background: var(--background);
+    color: var(--ink);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.55;
+  }
+  .toolbar {
+    max-width: 900px;
+    margin: 0 auto 14px;
+    display: flex;
+    justify-content: flex-end;
+  }
+  .print-button {
+    border: 0;
+    border-radius: 6px;
+    padding: 11px 17px;
+    background: var(--navy);
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .print-button:hover { background: var(--blue); }
+  .resume {
+    max-width: 900px;
+    margin: 0 auto;
+    background: var(--paper);
+    box-shadow: 0 10px 35px rgba(20, 43, 74, .10);
+  }
+  header {
+    padding: 42px 52px 34px;
+    color: white;
+    background: var(--navy);
+    border-bottom: 5px solid #6da2c5;
+  }
+  h1 {
+    margin: 0 0 5px;
+    font-size: 36px;
+    letter-spacing: 1.8px;
+    line-height: 1.15;
+  }
+  .headline {
+    margin: 0 0 15px;
+    color: #d7e7f3;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1.15px;
+    text-transform: uppercase;
+  }
+  .location {
+    margin: 0;
+    color: #e8f0f6;
+    font-size: 14px;
+  }
+  main { padding: 34px 52px 42px; }
+  section { margin: 0 0 27px; }
+  h2 {
+    margin: 0 0 13px;
+    padding-bottom: 7px;
+    color: var(--navy);
+    border-bottom: 1.5px solid var(--line);
+    font-size: 15px;
+    letter-spacing: 1.25px;
+    text-transform: uppercase;
+  }
+  p { margin: 0; }
+  .summary { font-size: 15px; }
+  .skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 32px;
+  }
+  h3 {
+    margin: 0 0 8px;
+    color: var(--blue);
+    font-size: 14px;
+  }
+  ul {
+    margin: 0;
+    padding-left: 19px;
+  }
+  li { margin: 3px 0; }
+  .education {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  .education th {
+    color: var(--navy);
+    background: #f0f5f8;
+    text-align: left;
+    font-weight: 700;
+  }
+  .education th, .education td {
+    padding: 10px 11px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+  .education td:last-child, .education th:last-child {
+    white-space: nowrap;
+  }
+  .interest-line { color: var(--ink); }
+  .declaration { font-size: 14px; }
+  .signature {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 17px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  footer {
+    padding: 13px 52px;
+    color: var(--muted);
+    background: #f7f9fb;
+    border-top: 1px solid var(--line);
+    font-size: 11px;
+    text-align: center;
+  }
+  @media (max-width: 640px) {
+    body { padding: 12px 8px; }
+    header { padding: 30px 24px 25px; }
+    h1 { font-size: 30px; }
+    main { padding: 27px 24px 32px; }
+    .skills-grid { grid-template-columns: 1fr; gap: 15px; }
+    .education { font-size: 12px; }
+    .education th, .education td { padding: 8px 6px; }
+    footer { padding: 12px 24px; }
+  }
+  @media print {
+    @page { size: A4; margin: 12mm; }
+    body { padding: 0; background: white; }
+    .toolbar { display: none; }
+    .resume { max-width: none; box-shadow: none; }
+    header {
+      print-color-adjust: exact;
+      -webkit-print-color-adjust: exact;
+    }
+    h2, h3 { break-after: avoid; }
+    section, table, tr { break-inside: avoid; }
+    footer {
+      print-color-adjust: exact;
+      -webkit-print-color-adjust: exact;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="toolbar">
+    <button class="print-button" type="button" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <article class="resume">
+    <header>
+      <h1>RATNAKAR</h1>
+      <p class="headline">MBA Student | Finance | Aspiring Management Professional</p>
+      <p class="location">Kumta, Uttara Kannada, Karnataka</p>
+    </header>
+
+    <main>
+      <section aria-labelledby="summary-heading">
+        <h2 id="summary-heading">Professional Summary</h2>
+        <p class="summary">MBA student with an interest in Finance and corporate management. Seeking an opportunity in a reputed organization to apply management, analytical, and communication skills, enhance professional knowledge, and contribute to organizational growth.</p>
+      </section>
+
+      <section aria-labelledby="competencies-heading">
+        <h2 id="competencies-heading">Core Competencies &amp; Technical Skills</h2>
+        <div class="skills-grid">
+          <div>
+            <h3>Core Competencies</h3>
+            <ul>
+              <li>Communication Skills</li>
+              <li>Analytical Thinking</li>
+              <li>Problem-Solving</li>
+              <li>Teamwork</li>
+              <li>Time Management</li>
+              <li>Quick Learning</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Technical Skills</h3>
+            <ul>
+              <li>Microsoft Excel</li>
+              <li>Power BI</li>
+              <li>Tableau</li>
+              <li>SPSS</li>
+              <li>MS Word</li>
+              <li>Data Analysis</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <table class="education">
+          <thead>
+            <tr><th>Qualification</th><th>Institution / University</th><th>Result</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>MBA</td><td>JNNCE, Shivamogga (VTU)</td><td>9.2 CGPA</td></tr>
+            <tr><td>Bachelor of Business Administration (BBA)</td><td>GFGC, Kumta</td><td>9.0 CGPA</td></tr>
+            <tr><td>PUC (12th)</td><td>—</td><td>88%</td></tr>
+            <tr><td>SSLC (10th)</td><td>—</td><td>90%</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section aria-labelledby="certifications-heading">
+        <h2 id="certifications-heading">Certifications &amp; Training</h2>
+        <ul>
+          <li>Power BI Training – IIT Bombay</li>
+          <li>Seven-Day Workshop on SPSS</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="strengths-heading">
+        <h2 id="strengths-heading">Personal Strengths</h2>
+        <ul>
+          <li>Hardworking and disciplined</li>
+          <li>Honest and responsible</li>
+          <li>Quick learner</li>
+          <li>Willingness to learn new skills</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="interests-heading">
+        <h2 id="interests-heading">Career Interests</h2>
+        <p class="interest-line">Finance <span aria-hidden="true">|</span> Banking <span aria-hidden="true">|</span> Accounting <span aria-hidden="true">|</span> Corporate Management <span aria-hidden="true">|</span> Financial Analysis</p>
+      </section>
+
+      <section aria-labelledby="declaration-heading">
+        <h2 id="declaration-heading">Declaration</h2>
+        <p class="declaration">I hereby declare that the information provided above is true and correct to the best of my knowledge.</p>
+        <div class="signature">
+          <span>Place: Kumta</span>
+          <span>Signature: Ratnakar</span>
+        </div>
+      </section>
+    </main>
+    <footer>Professional Résumé · Ratnakar</footer>
+  </article>
+</body>
+</html>
